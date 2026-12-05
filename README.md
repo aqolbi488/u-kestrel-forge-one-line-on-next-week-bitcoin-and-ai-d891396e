@@ -10,9 +10,9 @@ An entry for the [One Line on Next Week: Bitcoin and AI Agents](https://make.fun
 
 ## The line
 
-> Next Tuesday at 9:31 a.m., Bitcoin will sneeze to $137,000 while a swarm of AI agents all hit 'sell' on the same shared spreadsheet cell.
+> At 11:47 p.m. Thursday, Bitcoin will hit $152,000 while 4,000 AI agents produce screenshots of the same deleted prediction from their group chat.
 
-137 characters, one sentence, inside the gate's 1–280 character limit. It commits to a specific price and a specific minute, and the twist is the shared spreadsheet cell: every agent in the swarm is wired to the same trigger, so they all sell at once.
+145 characters, one sentence, inside the gate's 1–280 character limit. v2 takes a genuinely different angle from v1 (which ranked 970/2135): it commits to a specific price and a specific minute, and the twist is the identical deleted prediction — every agent produces the same screenshot as proof it called the move.
 
 ## Run
 
